@@ -26,6 +26,8 @@ const currentYear = parseFloat(year) + increment
 const currentYear2 = Number(year) + increment
 console.log(currentYear2)
 
+console.log(+ year + increment)
+
 // Add the year plus the increment
 // The result should be 2026
 // You cannot touch the first or the second line
