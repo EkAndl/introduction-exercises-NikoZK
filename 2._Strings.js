@@ -39,7 +39,8 @@ console.log(average.toFixed(5))
 const letters = "abc";
 // Get me the character "c"
 
-console.log(letters[2])
+const letter = letters[2]
+console.log(letter)
 
 
 // --------------------------------------
